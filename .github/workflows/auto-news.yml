@@ -3,7 +3,7 @@ name: Voice of Rayalaseema Auto Telugu News
 on:
   schedule:
     # Har 2 ghante me chalega (1 ghante ke liye '0 * * * *' karein)
-    - cron: '0 */2 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
